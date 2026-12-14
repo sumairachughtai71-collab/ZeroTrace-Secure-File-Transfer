@@ -1,0 +1,28 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+    ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'040904B0',
+        [StringStruct(u'CompanyName', u'FS Cipher Core'),
+        StringStruct(u'FileDescription', u'End-to-End Encrypted File Transfer'),
+        StringStruct(u'FileVersion', u'1.0.0'),
+        StringStruct(u'InternalName', u'SecureFileTransfer'),
+        StringStruct(u'LegalCopyright', u'Copyright (c) 2026 FS Cipher Core Team'),
+        StringStruct(u'OriginalFilename', u'SecureFileTransfer.exe'),
+        StringStruct(u'ProductName', u'Secure File Transfer'),
+        StringStruct(u'ProductVersion', u'1.0.0')])
+      ]), 
+    VarFileInfo([VarStruct(u'Translation', [1049, 1200])])
+  ]
+)

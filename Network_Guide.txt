@@ -1,0 +1,34 @@
+========================================
+   NETWORK SETUP GUIDE (For Long-Distance Transfer)
+========================================
+
+PROBLEM: If you and your friend are on different WiFi networks (e.g., different houses or cities), the software will show "Connection Timeout" because local IP addresses (192.168.x.x) only work on the same WiFi.
+
+SOLUTION: Use ZeroTier. It creates a secure, encrypted virtual WiFi network over the Internet, allowing our software to connect seamlessly across the globe.
+
+STEP-BY-STEP GUIDE:
+
+Step 1: Install ZeroTier
+- Both you and your friend must download ZeroTier from: https://www.zerotier.com/download/
+- Install it on your computers.
+
+Step 2: Create a Network (Sender does this)
+- Go to https://my.zerotier.com and create a free account.
+- Click "Create A Network".
+- Copy the 16-digit Network ID.
+
+Step 3: Join the Network (Both do this)
+- Open the ZeroTier app on your PC.
+- Paste the 16-digit Network ID and click "Join".
+
+Step 4: Authorize (Sender does this)
+- Go back to my.zerotier.com.
+- Check the box next to your friend's computer to "Allow" them.
+
+Step 5: Get the Virtual IP
+- In the ZeroTier app, you will see a new IP address assigned to you (usually starting with 10.x.x.x or 172.x.x.x).
+- Send this Virtual IP to your friend.
+
+Step 6: Transfer Files!
+- In "Secure File Transfer", enter this Virtual IP in the "Receiver IP" box.
+- Click Send! The file will travel securely across the internet directly to your friend!

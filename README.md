@@ -4,10 +4,6 @@
 
 ZeroTrace is a Python desktop application with a `CustomTkinter` GUI designed for secure file transfer using hybrid encryption (**RSA-2048** + **AES-128 via Fernet**) and file integrity verification (**SHA-256**).
 
-## Team Members
-* **Sumaira Majeed** (`CSEC231102071`)
-* **Faizan Ahmad Faiz** (`CSEC231102110`)
-
 ## Key Features
 * **Hybrid Encryption:** Protects file transfers using RSA-2048 key wrapping and AES-128 (Fernet) symmetric encryption.
 * **Integrity Verification:** Computes SHA-256 hashes before sending and verifies them after decryption to detect tampering or corruption.
